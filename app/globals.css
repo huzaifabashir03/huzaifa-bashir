@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --background: #09090b;
+  --foreground: #f4f4f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(16, 185, 129, 0.3);
+  color: #d1fae5;
+}
+
+.hero-ambient {
+  background:
+    radial-gradient(ellipse at top, rgba(6, 78, 59, 0.2), transparent 48%),
+    radial-gradient(
+      circle at 78% 36%,
+      rgba(14, 165, 233, 0.12),
+      transparent 28%
+    ),
+    #020617;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(71, 85, 105, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(71, 85, 105, 0.08) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+  mask-image: linear-gradient(to bottom, black, transparent 72%);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

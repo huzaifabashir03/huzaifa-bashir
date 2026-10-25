@@ -2,32 +2,38 @@
   "name": "huzaifa-bashir-portfolio",
   "private": true,
   "version": "1.0.0",
-  "description": "Premium MERN Stack Developer Portfolio",
+  "description": "Huzaifa Bashir - Next.js, NestJS, and PostgreSQL Engineer portfolio",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "lint": "eslint src --ext js,jsx"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
-    "@tailwindcss/vite": "^4.3.0",
     "framer-motion": "^10.16.4",
-    "lucide-react": "^0.263.1",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-icons": "^4.11.0",
-    "react-scroll": "^1.8.10",
-    "tailwindcss": "^4.3.0"
+    "lucide-react": "^0.468.0",
+    "next": "14.2.35",
+    "nodemailer": "^6.9.16",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.17"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^6.0.2",
-    "terser": "^5.48.0",
-    "vite": "^8.0.16"
+    "@types/node": "^22.10.2",
+    "@types/nodemailer": "^6.4.16",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8.4.49",
+    "typescript": "^5.7.2"
   },
   "engines": {
-    "node": ">=14.0.0",
+    "node": ">=18.17.0",
     "npm": ">=6.0.0"
   }
 }
