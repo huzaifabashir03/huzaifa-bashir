@@ -1,71 +1,78 @@
 const primaryStack = [
-  "Next.js · App Router",
-  "NestJS",
-  "PostgreSQL",
-  "TypeScript",
+  ["01", "Next.js", "App Router, Server Components, and React"],
+  ["02", "TypeScript", "Typed products across the full stack"],
+  ["03", "PostgreSQL", "Reliable relational data and workflows"],
+  ["04", "Node.js", "APIs, services, and real-time systems"],
 ];
 
 const ecosystemStack = [
-  "Node.js",
+  "React",
+  "NestJS",
   "Express",
+  "REST & GraphQL",
+  "Prisma / Drizzle",
   "MongoDB",
-  "Tailwind CSS",
   "Docker",
   "Supabase",
-  "TypeORM / Prisma",
+  "Tailwind CSS",
   "Git",
+  "Python",
+  "PHP",
+  "Performance Optimization",
+  "LLM Integration",
+  "RAG",
 ];
-
-function StackPill({ label }: { label: string }) {
-  return (
-    <span className="inline-flex items-center rounded-full border border-zinc-700/80 bg-zinc-900/80 px-3.5 py-2 font-mono text-xs text-zinc-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-400/50 hover:bg-emerald-400/5 hover:text-emerald-200">
-      <span className="mr-2 h-1.5 w-1.5 rounded-full bg-emerald-400/80" />
-      {label}
-    </span>
-  );
-}
 
 export function TechStack() {
   return (
     <section
       id="skills"
-      className="scroll-mt-24 mx-auto w-full max-w-7xl px-6 lg:px-8"
+      className="scroll-mt-24 mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8"
     >
-      <div className="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
-        <div>
-          <p className="font-mono text-sm text-sky-300">01 / The toolkit</p>
-          <h2 className="mt-4 max-w-md text-3xl font-semibold tracking-tight text-zinc-100 sm:text-4xl">
-            A focused stack for ambitious products.
-          </h2>
-          <p className="mt-5 max-w-md text-base leading-7 text-zinc-400">
-            I choose boring, proven foundations where they matter and modern
-            tools where they create a better product experience.
+      <div className="grid border-y border-black/10 lg:grid-cols-[0.78fr_1.22fr]">
+        <div className="py-10 pr-0 lg:border-r lg:border-black/10 lg:py-14 lg:pr-12">
+          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#3155f5]">
+            01 / The toolkit
           </p>
+          <h2 className="font-display mt-5 max-w-md text-4xl leading-[1.02] tracking-tight sm:text-5xl">
+            Built on tools that hold up.
+          </h2>
         </div>
 
-        <div className="space-y-8 border-l border-zinc-800 pl-6 sm:pl-8">
-          <div>
-            <p className="mb-4 font-mono text-xs uppercase tracking-[0.18em] text-emerald-300">
-              Primary stack
-            </p>
-            <div className="flex flex-wrap gap-2.5">
-              {primaryStack.map((technology) => (
-                <StackPill key={technology} label={technology} />
-              ))}
+        <div className="grid sm:grid-cols-2 lg:pl-12">
+          {primaryStack.map(([number, technology, description]) => (
+            <div
+              key={technology}
+              className="flex min-h-32 flex-col justify-between border-t border-black/10 py-5 sm:border-l sm:border-t-0 sm:px-5 lg:min-h-44"
+            >
+              <div className="flex items-start justify-between">
+                <span className="font-mono text-[10px] text-black/40">
+                  {number}
+                </span>
+              </div>
+              <div>
+                <span className="block text-right text-lg font-semibold leading-tight sm:text-xl">
+                  {technology}
+                </span>
+                <span className="mt-2 block max-w-44 text-right text-xs leading-5 text-black/45">
+                  {description}
+                </span>
+              </div>
             </div>
-          </div>
-
-          <div>
-            <p className="mb-4 font-mono text-xs uppercase tracking-[0.18em] text-zinc-500">
-              Secondary / ecosystem
-            </p>
-            <div className="flex flex-wrap gap-2.5">
-              {ecosystemStack.map((technology) => (
-                <StackPill key={technology} label={technology} />
-              ))}
-            </div>
-          </div>
+          ))}
         </div>
+      </div>
+
+      <div className="flex flex-wrap items-center gap-x-5 gap-y-3 py-5 font-mono text-[10px] uppercase tracking-[0.08em] text-black/50">
+        {ecosystemStack.map((technology) => (
+          <span key={technology} className="flex items-center gap-5">
+            {technology}
+            <span
+              aria-hidden="true"
+              className="h-1 w-1 rounded-full bg-[#3155f5]"
+            />
+          </span>
+        ))}
       </div>
     </section>
   );

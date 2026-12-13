@@ -4,10 +4,10 @@ export const runtime = "edge";
 
 const technologies = [
   "Next.js",
-  "NestJS",
-  "PostgreSQL",
   "TypeScript",
-  "Node.js",
+  "Python",
+  "PHP",
+  "PostgreSQL",
 ];
 
 export async function GET() {
@@ -77,7 +77,7 @@ export async function GET() {
               width: 12,
             }}
           />
-          Product Engineer
+          Full Stack Engineer
         </div>
         <div
           style={{
@@ -100,7 +100,7 @@ export async function GET() {
             marginTop: 24,
           }}
         >
-          Full Stack Engineer — Next.js, NestJS &amp; PostgreSQL
+          Modern web applications, APIs, and digital products
         </div>
       </div>
 

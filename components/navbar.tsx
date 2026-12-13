@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 
 const links = [
-  { href: "#skills", label: "Skills" },
+  { href: "#skills", label: "Stack" },
+  { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#contact", label: "Contact" },
 ];
@@ -35,18 +36,19 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-black/10 bg-[#f3f1ea]/90 backdrop-blur-xl">
       <nav
         aria-label="Primary navigation"
-        className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8"
+        className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-6 lg:px-8"
       >
         <a
           href="#top"
-          className="font-mono text-sm font-semibold tracking-tight text-zinc-100 transition-colors hover:text-emerald-300"
+          className="font-display text-xl tracking-tight text-black"
+          aria-label="Back to top"
         >
-          HB<span className="text-emerald-400">.</span>
+          HB<span className="text-[#3155f5]">.</span>
         </a>
-        <div className="flex items-center gap-1 rounded-full border border-zinc-800 bg-zinc-900/70 p-1">
+        <div className="flex min-w-0 items-center justify-center gap-0 border-x border-black/10 px-0.5 sm:gap-1 sm:px-2">
           {links.map((link) => {
             const isActive = activeSection === link.href;
 
@@ -55,10 +57,8 @@ export function Navbar() {
                 key={link.href}
                 href={link.href}
                 aria-current={isActive ? "location" : undefined}
-                className={`rounded-full px-3 py-1.5 text-xs font-medium transition-colors sm:px-4 ${
-                  isActive
-                    ? "bg-zinc-800 text-emerald-300"
-                    : "text-zinc-500 hover:text-zinc-100"
+                className={`px-1.5 py-2 text-[11px] font-semibold transition-colors sm:px-4 sm:text-xs ${
+                  isActive ? "text-[#3155f5]" : "text-black/55 hover:text-black"
                 }`}
               >
                 {link.label}
@@ -68,7 +68,7 @@ export function Navbar() {
         </div>
         <a
           href="#contact"
-          className="hidden items-center gap-1 text-xs font-medium text-zinc-400 transition-colors hover:text-sky-300 sm:inline-flex"
+          className="hidden items-center gap-1 border-b border-black pb-1 text-xs font-semibold text-black transition-colors hover:border-[#3155f5] hover:text-[#3155f5] sm:inline-flex"
         >
           Let&apos;s talk
           <ArrowUpRight className="h-3.5 w-3.5" />

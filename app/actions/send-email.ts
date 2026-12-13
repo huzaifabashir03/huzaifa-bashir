@@ -69,7 +69,7 @@ export async function sendEmail(
   const smtpUser = process.env.SMTP_USER;
   const smtpPassword = process.env.SMTP_PASS ?? process.env.SMTP_PASSWORD;
   const contactEmail =
-    process.env.CONTACT_EMAIL ?? "huzaifabashir.dev@gmail.com";
+    process.env.CONTACT_EMAIL ?? "huzaifabashir444@gmail.com";
 
   if (!smtpHost || !smtpUser || !smtpPassword) {
     console.info("Contact submission received without SMTP configuration", {
@@ -79,8 +79,9 @@ export async function sendEmail(
     });
 
     return {
-      status: "success",
-      message: "Thanks for reaching out. Your message has been noted.",
+      status: "error",
+      message:
+        "The contact form is not configured yet. Please email huzaifabashir444@gmail.com directly.",
     };
   }
 

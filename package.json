@@ -2,7 +2,7 @@
   "name": "huzaifa-bashir-portfolio",
   "private": true,
   "version": "1.0.0",
-  "description": "Huzaifa Bashir - Next.js, NestJS, and PostgreSQL Engineer portfolio",
+  "description": "Huzaifa Bashir - Full Stack Engineer portfolio",
   "type": "module",
   "scripts": {
     "dev": "next dev",

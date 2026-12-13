@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useFormState, useFormStatus } from "react-dom";
-import { Check, Clipboard, Github, Linkedin, Mail, Send } from "lucide-react";
+import { Check, Clipboard, Download, Github, Linkedin, Mail, Send } from "lucide-react";
 import { sendEmail } from "@/app/actions/send-email";
 
 type ContactState = {
@@ -22,7 +22,7 @@ function SubmitButton() {
     <button
       type="submit"
       disabled={pending}
-      className="inline-flex items-center gap-2 rounded-md bg-emerald-400 px-5 py-3 text-sm font-semibold text-zinc-950 transition-colors hover:bg-emerald-300 disabled:cursor-not-allowed disabled:opacity-60"
+      className="inline-flex items-center gap-2 bg-[#3155f5] px-5 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#2444cc] disabled:cursor-not-allowed disabled:opacity-60"
     >
       {pending ? "Sending..." : "Send message"}
       <Send className="h-4 w-4" />
@@ -35,17 +35,21 @@ export function Contact() {
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
-    if (state.status !== "success") {
+    if (!copied) {
       return;
     }
 
-    const timeout = window.setTimeout(() => setCopied(false), 4000);
+    const timeout = window.setTimeout(() => setCopied(false), 2400);
     return () => window.clearTimeout(timeout);
-  }, [state.status]);
+  }, [copied]);
 
   async function copyEmail() {
-    await navigator.clipboard.writeText("huzaifabashir.dev@gmail.com");
-    setCopied(true);
+    try {
+      await navigator.clipboard.writeText("huzaifabashir444@gmail.com");
+      setCopied(true);
+    } catch {
+      window.location.href = "mailto:huzaifabashir444@gmail.com";
+    }
   }
 
   return (
@@ -53,16 +57,16 @@ export function Contact() {
       id="contact"
       className="scroll-mt-24 mx-auto w-full max-w-7xl px-6 lg:px-8"
     >
-      <div className="border-t border-zinc-800/80 pt-20">
+      <div className="border-t border-black/10 pt-16">
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div>
-            <p className="font-mono text-sm text-sky-300">
-              03 / Start a conversation
+            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#3155f5]">
+              04 / Start a conversation
             </p>
-            <h2 className="mt-4 max-w-lg text-3xl font-semibold tracking-tight text-zinc-100 sm:text-4xl">
+            <h2 className="font-display mt-4 max-w-lg text-4xl leading-[1.02] sm:text-6xl">
               Have a product challenge worth solving?
             </h2>
-            <p className="mt-5 max-w-md text-base leading-7 text-zinc-400">
+            <p className="mt-5 max-w-md text-base leading-7 text-black/55">
               Tell me what you are building, where it is stuck, or what should
               come next. I will reply with a considered next step.
             </p>
@@ -71,7 +75,7 @@ export function Contact() {
               <button
                 type="button"
                 onClick={copyEmail}
-                className="group flex items-center gap-3 text-left text-sm text-zinc-300 transition-colors hover:text-emerald-300"
+                className="group flex items-center gap-3 text-left text-sm font-medium text-black/70 transition-colors hover:text-[#3155f5]"
               >
                 {copied ? (
                   <Check className="h-4 w-4" />
@@ -79,31 +83,38 @@ export function Contact() {
                   <Clipboard className="h-4 w-4" />
                 )}
                 <span>
-                  {copied ? "Email copied" : "huzaifabashir.dev@gmail.com"}
+                  {copied ? "Email copied" : "huzaifabashir444@gmail.com"}
                 </span>
               </button>
-              <div className="flex flex-wrap gap-5 text-sm text-zinc-400">
+              <a
+                href="/huzaifa-bashir-resume.pdf"
+                download
+                className="inline-flex items-center gap-2 text-sm font-medium text-black/70 transition-colors hover:text-[#3155f5]"
+              >
+                <Download className="h-4 w-4" /> Download ATS resume
+              </a>
+              <div className="flex flex-wrap gap-5 text-sm text-black/55">
                 <a
                   href="https://github.com/huzaifabashir03"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Open Huzaifa Bashir's GitHub profile"
-                  className="inline-flex items-center gap-2 transition-colors hover:text-zinc-100"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-black"
                 >
                   <Github className="h-4 w-4" /> GitHub
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/huzaifa-bashir/"
+                  href="https://www.linkedin.com/in/huzaifabashir03/"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Open Huzaifa Bashir's LinkedIn profile"
-                  className="inline-flex items-center gap-2 transition-colors hover:text-sky-300"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-[#3155f5]"
                 >
                   <Linkedin className="h-4 w-4" /> LinkedIn
                 </a>
                 <a
-                  href="mailto:huzaifabashir.dev@gmail.com"
-                  className="inline-flex items-center gap-2 transition-colors hover:text-emerald-300"
+                  href="mailto:huzaifabashir444@gmail.com"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-[#3155f5]"
                 >
                   <Mail className="h-4 w-4" /> Email
                 </a>
@@ -113,10 +124,10 @@ export function Contact() {
 
           <form
             action={formAction}
-            className="space-y-5 border border-zinc-800 bg-zinc-950/70 p-6 sm:p-8"
+            className="space-y-5 border border-black/15 bg-[#f9f8f3] p-5 sm:p-8"
           >
             <div className="grid gap-5 sm:grid-cols-2">
-              <label className="space-y-2 text-sm text-zinc-300">
+              <label className="space-y-2 text-sm text-black/70">
                 <span>Name</span>
                 <input
                   name="name"
@@ -125,10 +136,10 @@ export function Contact() {
                   maxLength={100}
                   autoComplete="name"
                   placeholder="Your name"
-                  className="w-full border border-zinc-800 bg-zinc-900/70 px-3 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:border-emerald-400 focus:outline-none"
+                  className="w-full border border-black/15 bg-white px-3 py-3 text-sm text-black placeholder:text-black/35 focus:border-[#3155f5] focus:outline-none"
                 />
               </label>
-              <label className="space-y-2 text-sm text-zinc-300">
+              <label className="space-y-2 text-sm text-black/70">
                 <span>Email</span>
                 <input
                   name="email"
@@ -137,11 +148,11 @@ export function Contact() {
                   maxLength={254}
                   autoComplete="email"
                   placeholder="you@example.com"
-                  className="w-full border border-zinc-800 bg-zinc-900/70 px-3 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:border-emerald-400 focus:outline-none"
+                  className="w-full border border-black/15 bg-white px-3 py-3 text-sm text-black placeholder:text-black/55 focus:border-[#3155f5] focus:outline-none"
                 />
               </label>
             </div>
-            <label className="block space-y-2 text-sm text-zinc-300">
+            <label className="block space-y-2 text-sm text-black/70">
               <span>Message</span>
               <textarea
                 name="message"
@@ -149,13 +160,13 @@ export function Contact() {
                 maxLength={5000}
                 rows={7}
                 placeholder="Tell me a little about the project..."
-                className="w-full resize-y border border-zinc-800 bg-zinc-900/70 px-3 py-3 text-sm leading-6 text-zinc-100 placeholder:text-zinc-600 focus:border-emerald-400 focus:outline-none"
+                className="w-full resize-y border border-black/15 bg-white px-3 py-3 text-sm leading-6 text-black placeholder:text-black/55 focus:border-[#3155f5] focus:outline-none"
               />
             </label>
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
               <p
                 aria-live="polite"
-                className={`text-sm ${state.status === "error" ? "text-rose-300" : "text-emerald-300"}`}
+                className={`text-sm ${state.status === "error" ? "text-red-600" : "text-[#3155f5]"}`}
               >
                 {state.message}
               </p>
