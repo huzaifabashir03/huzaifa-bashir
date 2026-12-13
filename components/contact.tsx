@@ -2,7 +2,16 @@
 
 import { useEffect, useState } from "react";
 import { useFormState, useFormStatus } from "react-dom";
-import { Check, Clipboard, Download, Github, Linkedin, Mail, Send } from "lucide-react";
+import {
+  BriefcaseBusiness,
+  Check,
+  Clipboard,
+  Github,
+  Link2,
+  Linkedin,
+  Mail,
+  Send,
+} from "lucide-react";
 import { sendEmail } from "@/app/actions/send-email";
 
 type ContactState = {
@@ -86,13 +95,6 @@ export function Contact() {
                   {copied ? "Email copied" : "huzaifabashir444@gmail.com"}
                 </span>
               </button>
-              <a
-                href="/huzaifa-bashir-resume.pdf"
-                download
-                className="inline-flex items-center gap-2 text-sm font-medium text-black/70 transition-colors hover:text-[#3155f5]"
-              >
-                <Download className="h-4 w-4" /> Download ATS resume
-              </a>
               <div className="flex flex-wrap gap-5 text-sm text-black/55">
                 <a
                   href="https://github.com/huzaifabashir03"
@@ -111,6 +113,24 @@ export function Contact() {
                   className="inline-flex items-center gap-2 transition-colors hover:text-[#3155f5]"
                 >
                   <Linkedin className="h-4 w-4" /> LinkedIn
+                </a>
+                <a
+                  href="https://www.upwork.com/freelancers/~01c623629605bb44cc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Huzaifa Bashir's Upwork profile"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-black"
+                >
+                  <BriefcaseBusiness className="h-4 w-4" /> Upwork
+                </a>
+                <a
+                  href="https://linktr.ee/huzaifabashir03"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Huzaifa Bashir's Linktree"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-black"
+                >
+                  <Link2 className="h-4 w-4" /> Linktree
                 </a>
                 <a
                   href="mailto:huzaifabashir444@gmail.com"

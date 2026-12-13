@@ -1,4 +1,4 @@
-import { ArrowDownToLine, ArrowUpRight, MapPin } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import Image from "next/image";
 
 export function Hero() {
@@ -62,14 +62,6 @@ export function Hero() {
               className="inline-flex items-center gap-2 border-b border-black px-1 py-3 text-sm font-semibold text-black transition-colors hover:border-[#3155f5] hover:text-[#3155f5]"
             >
               Let&apos;s talk
-            </a>
-            <a
-              href="/huzaifa-bashir-resume.pdf"
-              download
-              className="inline-flex items-center gap-2 border-b border-black px-1 py-3 text-sm font-semibold text-black transition-colors hover:border-[#3155f5] hover:text-[#3155f5]"
-            >
-              Download resume
-              <ArrowDownToLine className="h-4 w-4" />
             </a>
           </div>
 

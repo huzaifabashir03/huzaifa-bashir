@@ -46,7 +46,8 @@ const structuredData = {
       sameAs: [
         "https://www.linkedin.com/in/huzaifabashir03/",
         "https://github.com/huzaifabashir03",
-        "https://peerlist.io",
+        "https://www.upwork.com/freelancers/~01c623629605bb44cc",
+        "https://linktr.ee/huzaifabashir03",
       ],
       knowsAbout: [
         "Full-stack development",
