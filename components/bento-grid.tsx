@@ -5,39 +5,33 @@ const projects = [
     number: "01",
     kind: "hospital",
     github: null,
-    demo: null,
-    eyebrow: "Featured · Healthcare platform",
+    demo: "https://macrohospitals.liveblog365.com/",
+    eyebrow: "Client project · Macro Solution Tools LTD",
     title: "Hospital Management System",
     description:
-      "A unified operational platform for patient records, appointments, clinical workflows, staff coordination, and administrative visibility.",
+      "A hospital management platform built for Macro Solution Tools LTD.",
     features: [
-      "Patient and appointment management",
-      "Role-based access for clinical and admin teams",
-      "Dashboards for operational and care workflows",
+      "Built for Macro Solution Tools LTD",
+      "Hospital management workflows",
+      "Live client application",
     ],
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "Node.js",
-      "PostgreSQL",
-      "REST APIs",
-    ],
+    technologies: ["Client project", "Healthcare", "Macro Solution Tools LTD"],
   },
   {
     number: "02",
-    kind: "workspace",
+    kind: "hotel",
     github: null,
-    demo: null,
-    eyebrow: "Internship project · Team leadership",
-    title: "Multi-Tenant Project Management",
+    demo: "https://macrohotel.liveblog365.com/",
+    eyebrow: "Client project · Macro Solution Tools LTD",
+    title: "Hotel Management System",
     description:
-      "A collaborative project management platform developed during my internship, where I served as team leader and helped coordinate planning and delivery.",
+      "A hotel management platform built for Macro Solution Tools LTD.",
     features: [
-      "Tenant isolation and role-based access",
-      "Coordinated team tasks and project delivery",
-      "Activity feeds and delivery dashboards",
+      "Built for Macro Solution Tools LTD",
+      "Hotel management workflows",
+      "Live client application",
     ],
-    technologies: ["Next.js", "NestJS", "PostgreSQL", "TypeORM"],
+    technologies: ["Client project", "Hospitality", "Macro Solution Tools LTD"],
   },
   {
     number: "03",
@@ -134,28 +128,30 @@ function HospitalPreview() {
   );
 }
 
-function WorkspacePreview() {
+function HotelPreview() {
   return (
     <div className="relative h-64 overflow-hidden border-b border-black/10 bg-[#e6e4dc] p-5 sm:h-72">
       <div className="absolute left-8 top-8 h-36 w-36 rounded-full border border-[#3155f5]/20" />
       <div className="relative ml-auto h-full max-w-md rotate-[-2deg] border border-black/15 bg-[#fafaf7] p-4 shadow-[8px_8px_0_rgba(49,85,245,0.14)] transition-transform duration-500 group-hover:rotate-0">
         <div className="flex items-center justify-between border-b border-black/10 pb-3">
-          <p className="text-xs font-bold">Sprint board</p>
+          <p className="text-xs font-bold">Hotel operations</p>
           <span className="h-6 w-16 bg-[#3155f5]" />
         </div>
         <div className="grid grid-cols-3 gap-2 pt-3">
-          {["Backlog", "In progress", "Review"].map((column, columnIndex) => (
-            <div key={column} className="border border-black/10 bg-white p-2">
-              <p className="font-mono text-[7px] text-black/45">{column}</p>
-              {[0, 1].map((item) => (
-                <div
-                  key={item}
-                  className={`mt-2 h-14 border border-black/10 p-2 ${item === 0 && columnIndex === 1 ? "border-l-2 border-l-[#3155f5]" : ""}`}
-                >
-                  <span className="block h-1.5 w-2/3 bg-black/15" />
-                  <span className="mt-3 block h-1.5 w-1/2 bg-black/10" />
-                </div>
-              ))}
+          {["Rooms", "Guests", "Service"].map((area, index) => (
+            <div key={area} className="border border-black/10 bg-white p-2">
+              <p className="font-mono text-[7px] text-black/45">{area}</p>
+              <div
+                className={`mt-3 flex h-16 items-end gap-1 border border-black/10 p-2 ${index === 0 ? "bg-[#3155f5]/5" : ""}`}
+              >
+                {[35, 65, 45, 80].map((height, barIndex) => (
+                  <span
+                    key={barIndex}
+                    className="flex-1 bg-[#3155f5]/35"
+                    style={{ height: `${height}%` }}
+                  />
+                ))}
+              </div>
             </div>
           ))}
         </div>
@@ -233,7 +229,7 @@ export function BentoGrid() {
               className={`group overflow-hidden border border-black/15 bg-[#f9f8f3] transition-transform duration-300 hover:-translate-y-1 ${isFeatured ? "lg:col-span-2" : ""}`}
             >
               {project.kind === "hospital" && <HospitalPreview />}
-              {project.kind === "workspace" && <WorkspacePreview />}
+              {project.kind === "hotel" && <HotelPreview />}
               {project.kind === "ai" && <AiResumePreview />}
 
               <div
@@ -274,32 +270,30 @@ export function BentoGrid() {
                       </span>
                     ))}
                   </div>
-                  {(project.demo || project.github) && (
-                    <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2">
-                      {project.demo && (
-                        <a
-                          href={project.demo}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-2 text-sm font-semibold text-[#3155f5] hover:text-[#2444cc]"
-                        >
-                          View live project
-                          <ArrowUpRight className="h-4 w-4" />
-                        </a>
-                      )}
-                      {project.github && (
-                        <a
-                          href={project.github}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-2 text-sm font-semibold text-[#3155f5] hover:text-[#2444cc]"
-                        >
-                          View source on GitHub
-                          <ArrowUpRight className="h-4 w-4" />
-                        </a>
-                      )}
-                    </div>
-                  )}
+                  <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2">
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 text-sm font-semibold text-[#3155f5] hover:text-[#2444cc]"
+                      >
+                        View live project
+                        <ArrowUpRight className="h-4 w-4" />
+                      </a>
+                    )}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 text-sm font-semibold text-[#3155f5] hover:text-[#2444cc]"
+                      >
+                        View source on GitHub
+                        <ArrowUpRight className="h-4 w-4" />
+                      </a>
+                    )}
+                  </div>
                 </div>
               </div>
             </article>
