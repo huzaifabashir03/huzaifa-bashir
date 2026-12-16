@@ -25,8 +25,13 @@ const jetBrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://huzaifa-bashir.vercel.app";
+const siteUrl = "https://huzaifa-bashir.vercel.app";
+const socialProfiles = [
+  "https://www.linkedin.com/in/huzaifabashir03/",
+  "https://github.com/huzaifabashir03",
+  "https://www.upwork.com/freelancers/~01c623629605bb44cc",
+  "https://linktr.ee/huzaifabashir03",
+];
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -35,47 +40,63 @@ const structuredData = {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
       name: "Huzaifa Bashir",
-      jobTitle: "Full Stack Engineer",
+      alternateName: [
+        "huzafabashir03",
+        "Huzaifa Bashir Full Stack Engineer",
+      ],
+      jobTitle: "Full Stack Engineer & AI Developer",
       url: siteUrl,
       image: new URL("/huzaifa-bashir-full-stack-engineer.png", siteUrl).toString(),
-      email: "mailto:huzaifabashir444@gmail.com",
+      email: "huzaifabashir444@gmail.com",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Phalia",
+        addressRegion: "Punjab",
+        addressCountry: "PK",
+      },
       worksFor: {
         "@type": "Organization",
-        name: "Macro Solution Tools LTD",
+        name: "Huzaifa Bashir Web & AI Stack",
       },
-      sameAs: [
-        "https://www.linkedin.com/in/huzaifabashir03/",
-        "https://github.com/huzaifabashir03",
-        "https://www.upwork.com/freelancers/~01c623629605bb44cc",
-        "https://linktr.ee/huzaifabashir03",
-      ],
+      sameAs: socialProfiles,
       knowsAbout: [
-        "Full-stack development",
-        "Web application development",
-        "Frontend development",
-        "Backend development",
         "Next.js",
         "React",
         "TypeScript",
         "Node.js",
-        "NestJS",
-        "PostgreSQL",
         "Python",
+        "AI Development",
+        "PostgreSQL",
         "PHP",
-        "Large language models (LLMs)",
-        "Retrieval-augmented generation (RAG)",
-        "Web performance optimization",
-        "REST APIs",
       ],
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": `${siteUrl}/#professional-service`,
+      name: "Huzaifa Bashir Web & AI Stack",
+      url: siteUrl,
+      founder: {
+        "@type": "Person",
+        "@id": `${siteUrl}/#person`,
+        name: "Huzaifa Bashir",
+      },
+      areaServed: [
+        "Phalia",
+        "Gujrat",
+        "Mandi Bahauddin",
+        "Pakistan",
+        "Worldwide",
+      ],
+      sameAs: socialProfiles,
     },
     {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
       url: siteUrl,
-      name: "Huzaifa Bashir | Full Stack Engineer",
-      alternateName: "Huzaifa Bashir Portfolio",
+      name: "Huzaifa Bashir Web & AI Stack",
+      alternateName: "Huzaifa Bashir (@huzafabashir03)",
       description:
-        "Portfolio of Huzaifa Bashir, a full stack engineer building reliable web applications and APIs from system design through deployment.",
+        "Portfolio of Huzaifa Bashir (@huzafabashir03), Full Stack Engineer and AI Developer in Phalia, Pakistan.",
       inLanguage: "en",
       publisher: { "@id": `${siteUrl}/#person` },
     },
@@ -83,9 +104,9 @@ const structuredData = {
       "@type": "ProfilePage",
       "@id": `${siteUrl}/#profilepage`,
       url: siteUrl,
-      name: "Huzaifa Bashir — Full Stack Engineer",
+      name: "Huzaifa Bashir (@huzafabashir03) — Full Stack Engineer & AI Developer",
       description:
-        "The professional portfolio of Huzaifa Bashir, full stack engineer and web application developer.",
+        "The professional portfolio of Huzaifa Bashir, Full Stack Engineer and AI Developer.",
       inLanguage: "en",
       isPartOf: { "@id": `${siteUrl}/#website` },
       about: { "@id": `${siteUrl}/#person` },
@@ -97,13 +118,17 @@ const structuredData = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Huzaifa Bashir | Full Stack Engineer",
+    default:
+      "Huzaifa Bashir (@huzafabashir03) — Full Stack Engineer & AI Developer",
     template: "%s | Huzaifa Bashir",
   },
   description:
-    "Huzaifa Bashir is a full stack engineer building reliable web applications and APIs, from system design and data modeling to production delivery.",
+    "Huzaifa Bashir (@huzafabashir03) is a Full Stack Engineer and AI Developer in Phalia, Pakistan. Discover Huzaifa Bashir Web & AI Stack, projects, and engineering services.",
   keywords: [
     "Huzaifa Bashir",
+    "huzafabashir03",
+    "Huzaifa Bashir Web & AI Stack",
+    "AI Developer",
     "Huzaifa Bashir Full Stack Engineer",
     "Huzaifa Bashir Full Stack Developer",
     "Full Stack Engineer Pakistan",
@@ -135,9 +160,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Huzaifa Bashir | Full Stack Engineer",
+    title:
+      "Huzaifa Bashir (@huzafabashir03) — Full Stack Engineer & AI Developer",
     description:
-      "Huzaifa Bashir builds reliable applications and APIs with a systems-minded approach to architecture, data modeling, maintainability, and production delivery.",
+      "Huzaifa Bashir (@huzafabashir03), Full Stack Engineer and AI Developer in Phalia, Pakistan. Explore Huzaifa Bashir Web & AI Stack.",
     images: [
       {
         url: "/huzaifa-bashir-full-stack-engineer.png",
@@ -149,9 +175,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Huzaifa Bashir | Full Stack Engineer",
+    title:
+      "Huzaifa Bashir (@huzafabashir03) — Full Stack Engineer & AI Developer",
     description:
-      "Huzaifa Bashir builds reliable applications and APIs, with a focus on architecture, data modeling, maintainability, and dependable delivery.",
+      "Huzaifa Bashir (@huzafabashir03), Full Stack Engineer and AI Developer in Phalia, Pakistan. Explore Huzaifa Bashir Web & AI Stack.",
     images: ["/huzaifa-bashir-full-stack-engineer.png"],
   },
   robots: {

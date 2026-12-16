@@ -16,7 +16,11 @@ export default function HomePage() {
       <Contact />
       <footer className="border-t border-black/10 px-6 py-8 lg:px-8">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 font-mono text-[11px] uppercase tracking-[0.12em] text-black/50 sm:flex-row sm:items-center sm:justify-between">
-          <span>Huzaifa Bashir · Full Stack Engineer</span>
+          <span>
+            Huzaifa Bashir · Full Stack Engineer ·{" "}
+            <span className="normal-case">@huzafabashir03</span>
+          </span>
+          <span className="normal-case">Huzaifa Bashir Web &amp; AI Stack</span>
           <span>Built with Next.js, TypeScript, and care.</span>
         </div>
       </footer>

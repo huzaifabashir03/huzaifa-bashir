@@ -27,19 +27,18 @@ export function Hero() {
               Full Stack Engineer
             </div>
           </div>
-
           <p className="mb-5 font-mono text-xs uppercase tracking-[0.18em] text-[#3155f5]">
-            Full Stack Engineer · Full-stack web development
+            Full Stack Engineer · AI Developer
           </p>
           <h1 className="font-display max-w-4xl text-5xl leading-[0.98] tracking-tight text-[#171714] sm:text-6xl lg:text-[88px]">
             Huzaifa Bashir
           </h1>
           <p className="mt-7 max-w-2xl text-base leading-7 text-black/60 sm:text-lg">
-            I build reliable web applications and APIs from system design
-            through deployment. My work spans frontend and backend engineering,
-            with a focus on clear architecture, sound data models, maintainable
-            code, performance, and dependable releases. I choose technologies
-            to suit each product, including{" "}
+            I build reliable web applications, APIs, and AI-powered tools from
+            system design through deployment. My work spans frontend and
+            backend engineering, with a focus on clear architecture, sound data
+            models, maintainable code, performance, and dependable releases. I
+            choose technologies to suit each product, including{" "}
             <span className="font-semibold text-black">Next.js</span>,{" "}
             <span className="font-semibold text-black">React</span>,{" "}
             <span className="font-semibold text-black">TypeScript</span>,{" "}
@@ -67,7 +66,7 @@ export function Hero() {
 
           <div className="mt-10 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-black/50">
             <MapPin className="h-4 w-4 text-[#3155f5]" />
-            <span>Pakistan · Working worldwide</span>
+            <span>Phalia, Pakistan · Working worldwide</span>
           </div>
         </div>
 

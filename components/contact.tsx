@@ -99,8 +99,9 @@ export function Contact() {
                 <a
                   href="https://github.com/huzaifabashir03"
                   target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Open Huzaifa Bashir's GitHub profile"
+                  rel="me noopener noreferrer"
+                  title="Huzaifa Bashir on GitHub (@huzafabashir03)"
+                  aria-label="Huzaifa Bashir on GitHub (@huzafabashir03)"
                   className="inline-flex items-center gap-2 transition-colors hover:text-black"
                 >
                   <Github className="h-4 w-4" /> GitHub
@@ -108,8 +109,9 @@ export function Contact() {
                 <a
                   href="https://www.linkedin.com/in/huzaifabashir03/"
                   target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Open Huzaifa Bashir's LinkedIn profile"
+                  rel="me noopener noreferrer"
+                  title="Huzaifa Bashir on LinkedIn"
+                  aria-label="Huzaifa Bashir on LinkedIn"
                   className="inline-flex items-center gap-2 transition-colors hover:text-[#3155f5]"
                 >
                   <Linkedin className="h-4 w-4" /> LinkedIn
@@ -117,8 +119,9 @@ export function Contact() {
                 <a
                   href="https://www.upwork.com/freelancers/~01c623629605bb44cc"
                   target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Open Huzaifa Bashir's Upwork profile"
+                  rel="me noopener noreferrer"
+                  title="Huzaifa Bashir on Upwork"
+                  aria-label="Huzaifa Bashir on Upwork"
                   className="inline-flex items-center gap-2 transition-colors hover:text-black"
                 >
                   <BriefcaseBusiness className="h-4 w-4" /> Upwork
@@ -126,14 +129,17 @@ export function Contact() {
                 <a
                   href="https://linktr.ee/huzaifabashir03"
                   target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Open Huzaifa Bashir's Linktree"
+                  rel="me noopener noreferrer"
+                  title="Huzaifa Bashir on Linktree (@huzafabashir03)"
+                  aria-label="Huzaifa Bashir on Linktree (@huzafabashir03)"
                   className="inline-flex items-center gap-2 transition-colors hover:text-black"
                 >
                   <Link2 className="h-4 w-4" /> Linktree
                 </a>
                 <a
                   href="mailto:huzaifabashir444@gmail.com"
+                  title="Email Huzaifa Bashir"
+                  aria-label="Email Huzaifa Bashir"
                   className="inline-flex items-center gap-2 transition-colors hover:text-[#3155f5]"
                 >
                   <Mail className="h-4 w-4" /> Email

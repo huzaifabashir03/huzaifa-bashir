@@ -1,5 +1,4 @@
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://huzaifa-bashir.vercel.app";
+const siteUrl = "https://huzaifa-bashir.vercel.app";
 
 export const revalidate = 86400;
 
@@ -10,9 +9,11 @@ export function GET() {
     new URL("/huzaifa-bashir-portfolio.png", siteUrl).toString(),
   ];
   const imageEntries = profileImages
-    .map((imageUrl) => `      <image:image>
+    .map(
+      (imageUrl) => `      <image:image>
         <image:loc>${imageUrl}</image:loc>
-      </image:image>`)
+      </image:image>`,
+    )
     .join("\n");
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
