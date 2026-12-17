@@ -100,8 +100,8 @@ export function Contact() {
                   href="https://github.com/huzaifabashir03"
                   target="_blank"
                   rel="me noopener noreferrer"
-                  title="Huzaifa Bashir on GitHub (@huzafabashir03)"
-                  aria-label="Huzaifa Bashir on GitHub (@huzafabashir03)"
+                  title="Huzaifa Bashir on GitHub (@huzaifabashir03)"
+                  aria-label="Huzaifa Bashir on GitHub (@huzaifabashir03)"
                   className="inline-flex items-center gap-2 transition-colors hover:text-black"
                 >
                   <Github className="h-4 w-4" /> GitHub
@@ -130,8 +130,8 @@ export function Contact() {
                   href="https://linktr.ee/huzaifabashir03"
                   target="_blank"
                   rel="me noopener noreferrer"
-                  title="Huzaifa Bashir on Linktree (@huzafabashir03)"
-                  aria-label="Huzaifa Bashir on Linktree (@huzafabashir03)"
+                  title="Huzaifa Bashir on Linktree (@huzaifabashir03)"
+                  aria-label="Huzaifa Bashir on Linktree (@huzaifabashir03)"
                   className="inline-flex items-center gap-2 transition-colors hover:text-black"
                 >
                   <Link2 className="h-4 w-4" /> Linktree

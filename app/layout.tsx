@@ -41,11 +41,11 @@ const structuredData = {
       "@id": `${siteUrl}/#person`,
       name: "Huzaifa Bashir",
       alternateName: [
-        "huzafabashir03",
+        "huzaifabashir03",
         "Huzaifa Bashir Full Stack Engineer",
       ],
       jobTitle: "Full Stack Engineer & AI Developer",
-      url: siteUrl,
+      url: `${siteUrl}/`,
       image: new URL("/huzaifa-bashir-full-stack-engineer.png", siteUrl).toString(),
       email: "huzaifabashir444@gmail.com",
       address: {
@@ -58,7 +58,11 @@ const structuredData = {
         "@type": "Organization",
         name: "Huzaifa Bashir Web & AI Stack",
       },
-      sameAs: socialProfiles,
+      sameAs: [
+        "https://github.com/huzaifabashir03",
+        "https://www.linkedin.com/in/huzaifabashir03/",
+        "https://linktr.ee/huzaifabashir03",
+      ],
       knowsAbout: [
         "Next.js",
         "React",
@@ -92,11 +96,11 @@ const structuredData = {
     {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
-      url: siteUrl,
-      name: "Huzaifa Bashir Web & AI Stack",
-      alternateName: "Huzaifa Bashir (@huzafabashir03)",
+      url: `${siteUrl}/`,
+      name: "Huzaifa Bashir",
+      alternateName: ["Huzaifa Bashir Portfolio", "@huzaifabashir03"],
       description:
-        "Portfolio of Huzaifa Bashir (@huzafabashir03), Full Stack Engineer and AI Developer in Phalia, Pakistan.",
+        "Portfolio of Huzaifa Bashir (@huzaifabashir03), Full Stack Engineer and AI Developer in Phalia, Pakistan.",
       inLanguage: "en",
       publisher: { "@id": `${siteUrl}/#person` },
     },
@@ -104,7 +108,7 @@ const structuredData = {
       "@type": "ProfilePage",
       "@id": `${siteUrl}/#profilepage`,
       url: siteUrl,
-      name: "Huzaifa Bashir (@huzafabashir03) — Full Stack Engineer & AI Developer",
+      name: "Huzaifa Bashir (@huzaifabashir03) — Full Stack Engineer & AI Developer",
       description:
         "The professional portfolio of Huzaifa Bashir, Full Stack Engineer and AI Developer.",
       inLanguage: "en",
@@ -119,14 +123,15 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default:
-      "Huzaifa Bashir (@huzafabashir03) — Full Stack Engineer & AI Developer",
+      "Huzaifa Bashir (@huzaifabashir03) — Full Stack Engineer & AI Developer",
     template: "%s | Huzaifa Bashir",
   },
+  applicationName: "Huzaifa Bashir",
   description:
-    "Huzaifa Bashir (@huzafabashir03) is a Full Stack Engineer and AI Developer in Phalia, Pakistan. Discover Huzaifa Bashir Web & AI Stack, projects, and engineering services.",
+    "Huzaifa Bashir (@huzaifabashir03) is a Full Stack Engineer and AI Developer in Phalia, Pakistan. Discover Huzaifa Bashir Web & AI Stack, projects, and engineering services.",
   keywords: [
     "Huzaifa Bashir",
-    "huzafabashir03",
+    "huzaifabashir03",
     "Huzaifa Bashir Web & AI Stack",
     "AI Developer",
     "Huzaifa Bashir Full Stack Engineer",
@@ -161,9 +166,9 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
     title:
-      "Huzaifa Bashir (@huzafabashir03) — Full Stack Engineer & AI Developer",
+      "Huzaifa Bashir (@huzaifabashir03) — Full Stack Engineer & AI Developer",
     description:
-      "Huzaifa Bashir (@huzafabashir03), Full Stack Engineer and AI Developer in Phalia, Pakistan. Explore Huzaifa Bashir Web & AI Stack.",
+      "Huzaifa Bashir (@huzaifabashir03), Full Stack Engineer and AI Developer in Phalia, Pakistan. Explore Huzaifa Bashir Web & AI Stack.",
     images: [
       {
         url: "/huzaifa-bashir-full-stack-engineer.png",
@@ -176,9 +181,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Huzaifa Bashir (@huzafabashir03) — Full Stack Engineer & AI Developer",
+      "Huzaifa Bashir (@huzaifabashir03) — Full Stack Engineer & AI Developer",
     description:
-      "Huzaifa Bashir (@huzafabashir03), Full Stack Engineer and AI Developer in Phalia, Pakistan. Explore Huzaifa Bashir Web & AI Stack.",
+      "Huzaifa Bashir (@huzaifabashir03), Full Stack Engineer and AI Developer in Phalia, Pakistan. Explore Huzaifa Bashir Web & AI Stack.",
     images: ["/huzaifa-bashir-full-stack-engineer.png"],
   },
   robots: {
