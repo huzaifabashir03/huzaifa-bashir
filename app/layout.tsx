@@ -164,7 +164,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: siteUrl,
+    url: `${siteUrl}/`,
     title:
       "Huzaifa Bashir (@huzaifabashir03) — Full Stack Engineer & AI Developer",
     description:
@@ -209,13 +209,15 @@ export default function RootLayout({
       lang="en"
       className={`${instrumentSans.variable} ${dmSerif.variable} ${jetBrainsMono.variable}`}
     >
-      <body>
+      <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
           }}
         />
+      </head>
+      <body>
         <div className="relative min-h-screen overflow-x-clip">
           <div className="relative z-10">{children}</div>
         </div>

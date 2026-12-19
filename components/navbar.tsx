@@ -43,10 +43,10 @@ export function Navbar() {
       >
         <a
           href="#top"
-          className="font-display text-xl tracking-tight text-black"
+          className="font-display whitespace-nowrap text-[13px] tracking-tight text-black sm:text-xl"
           aria-label="Back to top"
         >
-          HB<span className="text-[#3155f5]">.</span>
+          Huzaifa Bashir<span className="text-[#3155f5]">.</span>
         </a>
         <div className="flex min-w-0 items-center justify-center gap-0 border-x border-black/10 px-0.5 sm:gap-1 sm:px-2">
           {links.map((link) => {
@@ -57,7 +57,7 @@ export function Navbar() {
                 key={link.href}
                 href={link.href}
                 aria-current={isActive ? "location" : undefined}
-                className={`px-1.5 py-2 text-[11px] font-semibold transition-colors sm:px-4 sm:text-xs ${
+                className={`px-1 py-2 text-[11px] font-semibold transition-colors sm:px-4 sm:text-xs ${
                   isActive ? "text-[#3155f5]" : "text-black/55 hover:text-black"
                 }`}
               >
