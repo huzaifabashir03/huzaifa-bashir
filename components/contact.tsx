@@ -13,6 +13,7 @@ import {
   Send,
 } from "lucide-react";
 import { sendEmail } from "@/app/actions/send-email";
+import { profileLinks } from "@/lib/profile-links";
 
 type ContactState = {
   status: "idle" | "success" | "error";
@@ -97,7 +98,7 @@ export function Contact() {
               </button>
               <div className="flex flex-wrap gap-5 text-sm text-black/55">
                 <a
-                  href="https://github.com/huzaifabashir03"
+                  href={profileLinks.github}
                   target="_blank"
                   rel="me noopener noreferrer"
                   title="Huzaifa Bashir on GitHub (@huzaifabashir03)"
@@ -107,7 +108,7 @@ export function Contact() {
                   <Github className="h-4 w-4" /> GitHub
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/huzaifabashir03/"
+                  href={profileLinks.linkedin}
                   target="_blank"
                   rel="me noopener noreferrer"
                   title="Huzaifa Bashir on LinkedIn"
@@ -117,7 +118,7 @@ export function Contact() {
                   <Linkedin className="h-4 w-4" /> LinkedIn
                 </a>
                 <a
-                  href="https://www.upwork.com/freelancers/~01c623629605bb44cc"
+                  href={profileLinks.upwork}
                   target="_blank"
                   rel="me noopener noreferrer"
                   title="Huzaifa Bashir on Upwork"
@@ -127,7 +128,7 @@ export function Contact() {
                   <BriefcaseBusiness className="h-4 w-4" /> Upwork
                 </a>
                 <a
-                  href="https://linktr.ee/huzaifabashir03"
+                  href={profileLinks.linktree}
                   target="_blank"
                   rel="me noopener noreferrer"
                   title="Huzaifa Bashir on Linktree (@huzaifabashir03)"

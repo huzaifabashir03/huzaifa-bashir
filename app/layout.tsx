@@ -4,6 +4,7 @@ import {
   Instrument_Sans,
   JetBrains_Mono,
 } from "next/font/google";
+import { profileUrls } from "@/lib/profile-links";
 import "./globals.css";
 
 const instrumentSans = Instrument_Sans({
@@ -26,12 +27,6 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 const siteUrl = "https://huzaifa-bashir.vercel.app";
-const socialProfiles = [
-  "https://www.linkedin.com/in/huzaifabashir03/",
-  "https://github.com/huzaifabashir03",
-  "https://www.upwork.com/freelancers/~01c623629605bb44cc",
-  "https://linktr.ee/huzaifabashir03",
-];
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -58,11 +53,7 @@ const structuredData = {
         "@type": "Organization",
         name: "Huzaifa Bashir Web & AI Stack",
       },
-      sameAs: [
-        "https://github.com/huzaifabashir03",
-        "https://www.linkedin.com/in/huzaifabashir03/",
-        "https://linktr.ee/huzaifabashir03",
-      ],
+      sameAs: profileUrls,
       knowsAbout: [
         "Next.js",
         "React",
@@ -91,7 +82,7 @@ const structuredData = {
         "Pakistan",
         "Worldwide",
       ],
-      sameAs: socialProfiles,
+      sameAs: profileUrls,
     },
     {
       "@type": "WebSite",
